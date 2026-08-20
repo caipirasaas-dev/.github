@@ -1,0 +1,24 @@
+{
+  "name": "@caipirasaas/github-profile",
+  "version": "1.0.0",
+  "description": "GitHub Organization Profile & Central Automation for CaipiraSaaS (caipirasaas.dev)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/generate-readme.mjs",
+    "sync": "node scripts/sync-readme.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs",
+    "stats": "node scripts/fetch-stats.mjs"
+  },
+  "keywords": [
+    "caipirasaas",
+    "github-profile",
+    "saas",
+    "craftsmanship",
+    "cloud",
+    "devops"
+  ],
+  "author": "CaipiraSaaS <hello@caipirasaas.dev>",
+  "license": "MIT"
+}

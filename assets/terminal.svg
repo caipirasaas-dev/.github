@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 370" width="100%" height="100%">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090d13" />
+      <stop offset="100%" stop-color="#010409" />
+    </linearGradient>
+    <filter id="termShadow" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <style>
+    .code-text { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13px; line-height: 1.6; }
+    .t-prompt { fill: #6e7681; }
+    .t-cmd { fill: #e6edf3; font-weight: 600; }
+    .t-flag { fill: #58a6ff; }
+    .t-success { fill: #3fb950; font-weight: 500; }
+    .t-dim { fill: #484f58; }
+    .t-key { fill: #d29922; }
+    .t-val { fill: #c9d1d9; }
+    .t-val-green { fill: #3fb950; }
+    .t-cursor { fill: #3fb950; animation: blink 1s infinite steps(2); }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <!-- Container -->
+  <rect x="10" y="10" width="860" height="350" rx="10" fill="url(#termBg)" stroke="#30363d" stroke-width="1" filter="url(#termShadow)" />
+
+  <!-- Header Bar -->
+  <path d="M 10 20 Q 10 10 20 10 L 860 10 Q 870 10 870 20 L 870 44 L 10 44 Z" fill="#161b22" />
+  <line x1="10" y1="44" x2="870" y2="44" stroke="#21262d" stroke-width="1" />
+  
+  <circle cx="32" cy="27" r="4.5" fill="#484f58" />
+  <circle cx="47" cy="27" r="4.5" fill="#484f58" />
+  <circle cx="62" cy="27" r="4.5" fill="#484f58" />
+  <text x="440" y="31" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" fill="#8b949e">caipirasaas.dev — zsh</text>
+
+  <!-- Terminal Content -->
+  <g transform="translate(36, 74)" class="code-text">
+    <!-- Command -->
+    <text x="0" y="0">
+      <tspan class="t-prompt">$</tspan> <tspan class="t-cmd">caipirasaas</tspan> <tspan class="t-val">create client</tspan> <tspan class="t-flag">--architecture=resilient --deploy=production</tspan>
+    </text>
+
+    <!-- Execution steps -->
+    <text x="0" y="26" class="t-success">✔ understanding business problem</text>
+    <text x="0" y="48" class="t-success">✔ designing custom architecture</text>
+    <text x="0" y="70" class="t-success">✔ writing craftsmanship software</text>
+    <text x="0" y="92" class="t-success">✔ provisioning cloud infra (Terraform · AWS)</text>
+    <text x="0" y="114" class="t-success">✔ deploying continuous pipeline (CI/CD)</text>
+
+    <!-- Divider -->
+    <text x="0" y="142" class="t-dim">────────────────────────────────────────────────────────────</text>
+
+    <!-- Metadata table -->
+    <text x="0" y="168">
+      <tspan class="t-key">status     </tspan> <tspan class="t-val-green">● production</tspan>
+    </text>
+    <text x="0" y="190">
+      <tspan class="t-key">stack      </tspan> <tspan class="t-val">Node.js · TypeScript · React · Vite · Supabase</tspan>
+    </text>
+    <text x="0" y="212">
+      <tspan class="t-key">infra      </tspan> <tspan class="t-val">AWS · Terraform · Docker · GitHub Actions</tspan>
+    </text>
+    <text x="0" y="234">
+      <tspan class="t-key">delivery   </tspan> <tspan class="t-val">CI/CD · Zero Downtime · Automated Quality</tspan>
+    </text>
+
+    <!-- Ready prompt -->
+    <text x="0" y="266">
+      <tspan class="t-success">→ ready to serve.</tspan>
+    </text>
+    <rect x="142" y="254" width="8" height="15" class="t-cursor" />
+  </g>
+</svg>

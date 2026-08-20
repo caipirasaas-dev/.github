@@ -1,0 +1,43 @@
+name: Update Profile README
+
+on:
+  schedule:
+    - cron: '0 0 * * 1' # Runs every Monday at midnight UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    name: Regenerate Profile
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Regenerate READMEs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/generate-readme.mjs
+          node scripts/sync-readme.mjs
+          node scripts/validate.mjs
+
+      - name: Commit & Push Changes if any
+        run: |
+          git config --global user.name "caipirasaas-bot[bot]"
+          git config --global user.email "bot@caipirasaas.dev"
+          git add README.md profile/README.md assets/
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(profile): automated refresh of profile README and assets"
+            git push
+          fi
