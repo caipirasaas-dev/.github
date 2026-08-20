@@ -1,4 +1,4 @@
-import { writeFileSync, mkdirSync } from 'node:fs';
+import { writeFileSync, mkdirSync, cpSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -44,6 +44,8 @@ const techBadges = [
   { label: 'GitHub Actions', logo: 'githubactions', color: '2088FF' },
 ];
 
+const RAW_ASSETS_BASE = 'https://raw.githubusercontent.com/caipirasaas-dev/.github/main/assets';
+
 function generateMarkdown() {
   const badgeMarkdown = techBadges
     .map(
@@ -75,7 +77,7 @@ function generateMarkdown() {
 
 <div align="center">
   <a href="https://caipirasaas.dev">
-    <img src="./assets/header-banner.svg" alt="CaipiraSaaS — Software Artesanal · SaaS · Cloud" width="100%" />
+    <img src="${RAW_ASSETS_BASE}/header-banner.svg" alt="CaipiraSaaS — Software Artesanal · SaaS · Cloud" width="100%" />
   </a>
 </div>
 
@@ -106,7 +108,7 @@ Não trabalhamos com software de prateleira ou templates genéricos. Cada projet
 ### ⚡ \`# terminal execution\`
 
 <div align="center">
-  <img src="./assets/terminal.svg" alt="CaipiraSaaS Terminal Workflow" width="100%" />
+  <img src="${RAW_ASSETS_BASE}/terminal.svg" alt="CaipiraSaaS Terminal Workflow" width="100%" />
 </div>
 
 ---
@@ -114,7 +116,7 @@ Não trabalhamos com software de prateleira ou templates genéricos. Cada projet
 ### 🧭 \`# como trabalhamos\`
 
 <div align="center">
-  <img src="./assets/workflow-pipeline.svg" alt="CaipiraSaaS Lifecycle: Entender -> Projetar -> Construir -> Entregar" width="100%" />
+  <img src="${RAW_ASSETS_BASE}/workflow-pipeline.svg" alt="CaipiraSaaS Lifecycle: Entender -> Projetar -> Construir -> Entregar" width="100%" />
 </div>
 
 <br/>
@@ -213,7 +215,12 @@ const markdown = generateMarkdown();
 
 mkdirSync(resolve(rootDir, 'profile'), { recursive: true });
 
+// Also mirror assets in profile/assets for redundancy
+try {
+  cpSync(resolve(rootDir, 'assets'), resolve(rootDir, 'profile/assets'), { recursive: true });
+} catch {}
+
 writeFileSync(resolve(rootDir, 'profile/README.md'), markdown, 'utf-8');
 writeFileSync(resolve(rootDir, 'README.md'), markdown, 'utf-8');
 
-console.log('✓ Generated profile/README.md and README.md successfully.');
+console.log('✓ Generated profile/README.md and README.md with direct raw asset URLs.');

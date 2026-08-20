@@ -5,7 +5,7 @@
 
 <div align="center">
   <a href="https://caipirasaas.dev">
-    <img src="./assets/header-banner.svg" alt="CaipiraSaaS — Software Artesanal · SaaS · Cloud" width="100%" />
+    <img src="https://raw.githubusercontent.com/caipirasaas-dev/.github/main/assets/header-banner.svg" alt="CaipiraSaaS — Software Artesanal · SaaS · Cloud" width="100%" />
   </a>
 </div>
 
@@ -36,7 +36,7 @@ Não trabalhamos com software de prateleira ou templates genéricos. Cada projet
 ### ⚡ `# terminal execution`
 
 <div align="center">
-  <img src="./assets/terminal.svg" alt="CaipiraSaaS Terminal Workflow" width="100%" />
+  <img src="https://raw.githubusercontent.com/caipirasaas-dev/.github/main/assets/terminal.svg" alt="CaipiraSaaS Terminal Workflow" width="100%" />
 </div>
 
 ---
@@ -44,7 +44,7 @@ Não trabalhamos com software de prateleira ou templates genéricos. Cada projet
 ### 🧭 `# como trabalhamos`
 
 <div align="center">
-  <img src="./assets/workflow-pipeline.svg" alt="CaipiraSaaS Lifecycle: Entender -> Projetar -> Construir -> Entregar" width="100%" />
+  <img src="https://raw.githubusercontent.com/caipirasaas-dev/.github/main/assets/workflow-pipeline.svg" alt="CaipiraSaaS Lifecycle: Entender -> Projetar -> Construir -> Entregar" width="100%" />
 </div>
 
 <br/>

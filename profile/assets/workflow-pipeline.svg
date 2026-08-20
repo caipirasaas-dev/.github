@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 150" width="100%" height="100%">
+  <defs>
+    <linearGradient id="stepBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11161d" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .step-box { rx: 8px; fill: url(#stepBg); stroke: #30363d; stroke-width: 1; }
+    .step-num { font-family: 'SFMono-Regular', Consolas, monospace; font-size: 11px; fill: #3fb950; font-weight: 700; }
+    .step-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 15px; fill: #e6edf3; font-weight: 600; }
+    .step-desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11px; fill: #8b949e; }
+    .arrow { fill: #30363d; }
+  </style>
+
+  <g transform="translate(10, 10)">
+    <!-- Step 1 -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="195" height="130" class="step-box" />
+      <line x1="0" y1="0" x2="0" y2="130" stroke="#3fb950" stroke-width="4" />
+      <text x="16" y="28" class="step-num">01 // DISCOVERY</text>
+      <text x="16" y="54" class="step-title">Entender</text>
+      <text x="16" y="78" class="step-desc">Descobrir o problema real</text>
+      <text x="16" y="96" class="step-desc">do negócio antes de</text>
+      <text x="16" y="114" class="step-desc">escrever qualquer código.</text>
+    </g>
+
+    <!-- Arrow 1 -->
+    <path d="M 205 65 L 215 65" stroke="#484f58" stroke-width="2" stroke-dasharray="3,3" />
+
+    <!-- Step 2 -->
+    <g transform="translate(225, 0)">
+      <rect x="0" y="0" width="195" height="130" class="step-box" />
+      <line x1="0" y1="0" x2="0" y2="130" stroke="#58a6ff" stroke-width="4" />
+      <text x="16" y="28" class="step-num" style="fill: #58a6ff">02 // DESIGN</text>
+      <text x="16" y="54" class="step-title">Projetar</text>
+      <text x="16" y="78" class="step-desc">Definir arquitetura, banco,</text>
+      <text x="16" y="96" class="step-desc">APIs e tecnologias certas</text>
+      <text x="16" y="114" class="step-desc">sem complexidade inútil.</text>
+    </g>
+
+    <!-- Arrow 2 -->
+    <path d="M 430 65 L 440 65" stroke="#484f58" stroke-width="2" stroke-dasharray="3,3" />
+
+    <!-- Step 3 -->
+    <g transform="translate(450, 0)">
+      <rect x="0" y="0" width="195" height="130" class="step-box" />
+      <line x1="0" y1="0" x2="0" y2="130" stroke="#d29922" stroke-width="4" />
+      <text x="16" y="28" class="step-num" style="fill: #d29922">03 // BUILD</text>
+      <text x="16" y="54" class="step-title">Construir</text>
+      <text x="16" y="78" class="step-desc">Desenvolvimento artesanal,</text>
+      <text x="16" y="96" class="step-desc">clean code, testes e</text>
+      <text x="16" y="114" class="step-desc">iterações rápidas.</text>
+    </g>
+
+    <!-- Arrow 3 -->
+    <path d="M 655 65 L 665 65" stroke="#484f58" stroke-width="2" stroke-dasharray="3,3" />
+
+    <!-- Step 4 -->
+    <g transform="translate(675, 0)">
+      <rect x="0" y="0" width="185" height="130" class="step-box" />
+      <line x1="0" y1="0" x2="0" y2="130" stroke="#3fb950" stroke-width="4" />
+      <text x="16" y="28" class="step-num">04 // SHIP</text>
+      <text x="16" y="54" class="step-title">Entregar</text>
+      <text x="16" y="78" class="step-desc">CI/CD automatizado,</text>
+      <text x="16" y="96" class="step-desc">deploy em cloud, monitoramento</text>
+      <text x="16" y="114" class="step-desc">e evolução contínua.</text>
+    </g>
+  </g>
+</svg>
